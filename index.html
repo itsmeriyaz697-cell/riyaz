@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riyaz Chalise — Founder of Social Sathi, Nuwakot, Nepal</title>
+
+<!-- Core SEO -->
+<meta name="description" content="Riyaz Chalise is the founder of Social Sathi, building marketing and digital products for the Nepali market from Nuwakot, Nepal.">
+<meta name="keywords" content="Riyaz Chalise, who is Riyaz Chalise, Social Sathi, Social Sathi Nepal, Nuwakot entrepreneur">
+<meta name="author" content="Riyaz Chalise">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://riyazchalise.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Riyaz Chalise — Founder of Social Sathi">
+<meta property="og:description" content="Founder of Social Sathi, building marketing and digital products for the Nepali market from Nuwakot, Nepal.">
+<meta property="og:url" content="https://riyazchalise.com/">
+<meta property="og:site_name" content="Riyaz Chalise">
+<meta property="og:image" content="https://riyazchalise.com/og-image.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Riyaz Chalise — Founder of Social Sathi">
+<meta name="twitter:description" content="Founder of Social Sathi, building marketing and digital products for the Nepali market from Nuwakot, Nepal.">
+<meta name="twitter:image" content="https://riyazchalise.com/og-image.jpg">
+
+<!-- Person schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Riyaz Chalise",
+  "url": "https://riyazchalise.com/",
+  "jobTitle": "Founder",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Nuwakot",
+    "addressCountry": "Nepal"
+  },
+  "worksFor": [
+    { "@type": "Organization", "name": "Social Sathi" }
+  ],
+  "knowsAbout": ["Marketing", "Social Media Content", "Product Building", "AI Tools"]
+}
+</script>
+
+<!-- FAQ schema — targets "who is Riyaz Chalise" / "what is Social Sathi" queries -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who is Riyaz Chalise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Riyaz Chalise is the founder of Social Sathi, based in Nuwakot, Nepal. He builds marketing services and small digital products for the Nepali market."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Social Sathi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Social Sathi is a marketing service founded by Riyaz Chalise that offers tiered, AI-assisted social media content packages for small businesses in Nepal, from single-post trials to full monthly content plans."
+      }
+    }
+  ]
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<style>
+  :root {
+    --bg-color: #05070f;
+    --text-color: #f1f5f9;
+    --text-dim: #94a3b8;
+    --accent: #06b6d4;
+    --accent-2: #a855f7;
+    --card-glass: rgba(17, 24, 39, 0.7);
+  }
+  * { box-sizing: border-box; }
+  body, html {
+    margin: 0; padding: 0; width: 100%;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  #webgl-canvas {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    z-index: 1; pointer-events: none;
+  }
+  .content-layer { position: relative; z-index: 2; }
+  a { color: var(--accent); }
+  header {
+    min-height: 70vh; display: flex; flex-direction: column;
+    justify-content: center; align-items: center; text-align: center; padding: 2rem 1.5rem;
+  }
+  h1 {
+    font-size: clamp(2.2rem, 6vw, 3.5rem); margin: 0; font-weight: 800; letter-spacing: -1px;
+    background: linear-gradient(45deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .tagline { font-size: 1.15rem; color: var(--text-dim); margin: 1.25rem 0 0.5rem; max-width: 600px; }
+  .location { color: #6b7280; margin: 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+  section { margin-bottom: 2.25rem; }
+  .glass-card {
+    background: var(--card-glass); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08); padding: 2rem; border-radius: 16px;
+  }
+  h2 { color: var(--accent); margin-top: 0; font-size: 1.6rem; }
+  h3 { color: #fff; margin: 0 0 0.4rem; font-size: 1.05rem; }
+  p { color: #cbd5e1; margin: 0 0 0.75rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 1rem; }
+  .mini-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05); padding: 1.2rem; border-radius: 8px; }
+  .mini-card p { color: var(--text-dim); font-size: 0.92rem; margin: 0; }
+  .price { color: var(--accent-2); font-weight: 700; font-size: 0.95rem; margin-bottom: 0.35rem; }
+  footer { text-align: center; padding: 3rem 1.5rem; color: #4b5563; font-size: 0.85rem; }
+  @media (prefers-reduced-motion: reduce) {
+    #webgl-canvas { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<canvas id="webgl-canvas" aria-hidden="true"></canvas>
+
+<div class="content-layer">
+  <header>
+    <h1>Riyaz Chalise</h1>
+    <p class="tagline">Founder of Social Sathi</p>
+    <p class="location">Nuwakot, Nepal</p>
+  </header>
+
+  <main>
+    <article>
+      <section class="glass-card" id="about">
+        <h2>Who is Riyaz Chalise?</h2>
+        <p>I'm Riyaz Chalise, a founder and product builder based in Nuwakot, Nepal. I started <strong>Social Sathi</strong>, a social media content service built for small businesses. Outside of client work, I spend my time building small web and app products for the Nepali market — things like a local discovery app, a food delivery concept, and a reaction-time web game. I call this growing set of side projects my "Nepa Ecosystem."</p>
+      </section>
+
+      <section class="glass-card" id="social-sathi">
+        <h2>What is Social Sathi?</h2>
+        <p>Social Sathi is a separate marketing service I founded, focused on AI-assisted social media content for small businesses that need consistent posts without hiring a full agency. It's priced in simple tiers, from a low-cost trial up to a full monthly content package:</p>
+        <div class="grid">
+          <div class="mini-card">
+            <div class="price">$5 — Micro Trial</div>
+            <p>1 AI-generated post, a low-risk way to try the service.</p>
+          </div>
+          <div class="mini-card">
+            <div class="price">$10 — Starter Growth</div>
+            <p>3 posts plus 1 short video.</p>
+          </div>
+          <div class="mini-card">
+            <div class="price">$25 — Content Boost</div>
+            <p>6 posts plus 2 videos.</p>
+          </div>
+          <div class="mini-card">
+            <div class="price">$50 — Business Accelerator</div>
+            <p>12 posts plus 4 videos for a fuller monthly presence.</p>
+          </div>
+          <div class="mini-card">
+            <div class="price">$80 — Market Dominator</div>
+            <p>20 posts plus 6 videos, the top tier for businesses posting daily.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass-card" id="projects">
+        <h2>Other projects</h2>
+        <p>Smaller products I've built and shipped for the Nepali market:</p>
+        <div class="grid">
+          <div class="mini-card">
+            <h3>DS — Discover Something</h3>
+            <p>A local discovery app concept covering jobs, restaurants, events, real estate and more, built around location and category search.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Nepa Stop</h3>
+            <p>A reaction-time web game with local Kathmandu business sponsors.</p>
+          </div>
+          <div class="mini-card">
+            <h3>Khaja App</h3>
+            <p>A home-cooked food delivery concept for Nepal.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass-card" id="contact">
+        <h2>Get in touch</h2>
+        <p>For Social Sathi inquiries, reach out through the contact details on this site.</p>
+        <!-- TODO: add real email / social links here -->
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Riyaz Chalise, Nuwakot, Nepal.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion) return;
+
+  var canvas = document.querySelector('#webgl-canvas');
+  var scene = new THREE.Scene();
+  var camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+  var renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+  var particleCount = 1200;
+  var geometry = new THREE.BufferGeometry();
+  var positions = new Float32Array(particleCount * 3);
+  for (var i = 0; i < particleCount * 3; i++) {
+    positions[i] = (Math.random() - 0.5) * 12;
+  }
+  geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+  var material = new THREE.PointsMaterial({
+    size: 0.025, color: 0x06b6d4, transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending
+  });
+
+  var particleSystem = new THREE.Points(geometry, material);
+  scene.add(particleSystem);
+  camera.position.z = 3;
+
+  var mouseX = 0, mouseY = 0;
+  document.addEventListener('mousemove', function (e) {
+    mouseX = (e.clientX / window.innerWidth) - 0.5;
+    mouseY = (e.clientY / window.innerHeight) - 0.5;
+  });
+
+  var clock = new THREE.Clock();
+  function animate() {
+    var t = clock.getElapsedTime();
+    particleSystem.rotation.y = t * 0.05;
+    particleSystem.rotation.x = t * 0.02;
+    camera.position.x += (mouseX * 1.5 - camera.position.x) * 0.05;
+    camera.position.y += (-mouseY * 1.5 - camera.position.y) * 0.05;
+    camera.lookAt(scene.position);
+    renderer.render(scene, camera);
+    window.requestAnimationFrame(animate);
+  }
+  animate();
+
+  window.addEventListener('resize', function () {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+})();
+</script>
+</body>
+</html>
